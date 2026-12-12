@@ -1,10 +1,8 @@
-# NETWORKWALKSEMMANUEL-B084-WK4-PENETRATION-TEST
-Penetration Test
 # Mediroza General Hospital – Web Application Penetration Testing
 
 ## Project Overview
 
-This project documents an authorised black-box web application penetration testing exercise conducted as part of the **Networkwalks Week 4 Cybersecurity Program (Batch B083)**.
+This project documents an authorised black-box web application penetration testing exercise conducted as part of the **Networkwalks Week 4 Cybersecurity Program (Batch B084)**.
 
 The assessment focused on identifying security weaknesses in a simulated hospital web application, analysing potential information disclosure risks, documenting evidence, and recommending appropriate security improvements.
 
@@ -110,6 +108,6 @@ Sensitive information, credentials, private records, and exploit details are int
 
 ## Author
 
-**[Your Name]**  
-Cybersecurity Learner | IT Undergraduate
+Oshadhee Anupama Thalagoda  
+LinkedIn: www.linkedin.com/in/oshadhee-thalagoda-861b2329b
 
