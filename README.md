@@ -75,17 +75,6 @@ The exercise covered the following security issues:
 - Store database backups outside publicly accessible directories.
 - Apply appropriate access controls and encryption to backup files.
 
-## Repository Structure
-
-```text
-mediroza-web-penetration-testing/
-│
-├── README.md
-├── report/
-├── evidence/
-└── documentation/
-```
-
 ## Learning Outcomes
 
 Through this exercise, I gained practical experience in:
